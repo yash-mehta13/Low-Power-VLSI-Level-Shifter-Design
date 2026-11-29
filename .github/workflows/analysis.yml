@@ -1,0 +1,21 @@
+name: analysis
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r analysis/requirements.txt
+      - name: Compute metrics
+        run: python3 analysis/compute_metrics.py
+      - name: Regenerate charts
+        run: python3 analysis/plot_results.py
+      - name: Check generated files are up to date
+        run: git diff --exit-code -- data/derived_metrics.json

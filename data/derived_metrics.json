@@ -1,0 +1,44 @@
+{
+  "conventional": {
+    "label": "Conventional (CLS)",
+    "baseline": {
+      "power_pW": 498.33,
+      "delay_ns": 2.2744
+    },
+    "stacked": {
+      "power_pW": 402.2264,
+      "delay_ns": 2.3376
+    },
+    "power_saving_pct": 19.29,
+    "power_reduction_factor": 1.24,
+    "delay_change_pct": 2.78
+  },
+  "single_supply": {
+    "label": "Single supply (SSLS)",
+    "baseline": {
+      "power_pW": 31060.0,
+      "delay_ns": 0.33474
+    },
+    "stacked": {
+      "power_pW": 108.641,
+      "delay_ns": 2.564
+    },
+    "power_saving_pct": 99.65,
+    "power_reduction_factor": 285.9,
+    "delay_change_pct": 665.97
+  },
+  "contention_mitigated": {
+    "label": "Contention mitigated (CMLS)",
+    "baseline": {
+      "power_pW": 493.7354,
+      "delay_ns": 0.391815
+    },
+    "stacked": {
+      "power_pW": 396.75,
+      "delay_ns": 0.55206
+    },
+    "power_saving_pct": 19.64,
+    "power_reduction_factor": 1.24,
+    "delay_change_pct": 40.9
+  }
+}

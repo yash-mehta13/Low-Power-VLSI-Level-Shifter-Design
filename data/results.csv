@@ -1,0 +1,7 @@
+topology,variant,power_pW,delay_ns
+conventional,baseline,498.33,2.2744
+conventional,stacked,402.2264,2.3376
+single_supply,baseline,31060,0.33474
+single_supply,stacked,108.641,2.564
+contention_mitigated,baseline,493.7354,0.391815
+contention_mitigated,stacked,396.75,0.55206
