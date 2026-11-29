@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Cadence / Spectre run artefacts
+*.log
+*.raw
+psf/
+simulation/
+.cadence/
+*.cdslck*
+libManager.log*
+CDS.log*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

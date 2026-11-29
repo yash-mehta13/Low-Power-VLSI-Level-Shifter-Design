@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Low-Power VLSI Level Shifter Design Using Transistor Stacking"
+type: software
+authors:
+  - family-names: Mehta
+    given-names: Yash
+    affiliation: "Vellore Institute of Technology, Vellore"
+date-released: 2025-11-01
+license: MIT
+repository-code: "https://github.com/yash-mehta13/Low-Power-VLSI-Level-Shifter-Design"
+keywords:
+  - VLSI
+  - level shifter
+  - low power
+  - leakage
+  - transistor stacking
+  - Cadence Virtuoso
